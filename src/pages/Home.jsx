@@ -9,8 +9,6 @@ import { HeroStack, Particles } from '../components/HeroVisual'
 import { Parallax, Reveal, Scene, ScrollText } from '../components/Scroll3D'
 import { services } from '../data/services'
 import { plans } from '../data/pricing'
-import CurrencySwitch from '../components/CurrencySwitch'
-import { useCurrency } from '../lib/currency'
 import { demos } from '../data/demos'
 import { stages } from '../data/process'
 import { tiltHandlers, useMotionLevel } from '../lib/motion'
@@ -33,7 +31,6 @@ const Head = ({ title, to, link, children }) => (
 
 export default function Home() {
   const level = useMotionLevel()
-  const [currency] = useCurrency()
   const [failed, setFailed] = useState(false)
   const [gl, setGl] = useState(false)
   const fail = useCallback(() => setFailed(true), [])
@@ -146,10 +143,9 @@ export default function Home() {
       <Scene id="pricing">
         <section className="section">
           <div className="wrap">
-            <Head title="Website plans with clear prices" to="/pricing" link="All services and plans">Starting prices. The final cost depends on your requirements.</Head>
-            <div className="mb-8"><CurrencySwitch /></div>
+            <Head title="Website plans with clear prices" to="/pricing" link="All pricing and USD rates">Other services are quoted after we understand the scope.</Head>
             <div className="grid gap-5 lg:grid-cols-3">
-              {plans.filter((p) => p.visible && ['Landing Page', 'Business Website', 'Premium Website'].includes(p.name)).map((p, i) => <Reveal key={p.id} delay={i * 100}><PricingCard plan={p} currency={currency} /></Reveal>)}
+              {plans.filter((p) => p.visible && p.categoryId === 'website-development').map((p, i) => <Reveal key={p.id} delay={i * 100}><PricingCard plan={p} currency="INR" /></Reveal>)}
             </div>
           </div>
         </section>

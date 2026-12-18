@@ -9,7 +9,7 @@ React 19, Vite, Tailwind CSS 4, React Router, Framer Motion, Lucide.
 
 ## Edit without touching components
 - `src/data/config.js`  business details, domain, WhatsApp, email, Instagram
-- `src/data/pricing.js` every category, plan and price, in INR and USD (exact figures, no conversion). Edit the `rows` to change a price, add `popular` for the badge, or change `features` and `delivery`. The "Most Popular" badges, delivery times, feature lists and the monthly inclusions and limits are drafts: confirm or edit them before going live.
+- `src/data/pricing.js` every plan and price. USD website prices are the INR price converted at 90 INR per USD, then doubled; change `INR_PER_USD` or `USD_MULTIPLIER` at the top to reprice them all.
 - `src/data/services.js`, `faq.js`, `blog.js`, `demos.js`, `legal.js` (the four policy pages are written in full; edit the wording to match how you really work)
 - `src/data/reviews.js` published reviews. Empty on purpose: add only real, verified ones.
 
@@ -21,4 +21,4 @@ React 19, Vite, Tailwind CSS 4, React Router, Framer Motion, Lucide.
 5. If you add analytics or ad scripts, list them in `config.trackingScripts` (they load only after consent) and allow the domain in the Content-Security-Policy.
 
 ## Demo previews
-Images in `public/images/` (blog covers and demo banners) are 3D renders made with three.js. The generator is in `tools/` (run `npx vite` and open `/tools/art.html?s=chair`). The salon demo's live 3D chair is built in `src/lib/chair3d.js` and `src/components/SalonChair.jsx`.
+Images in `public/images/demo-*.jpg` are screenshots of the demos in `src/pages/demos/`.

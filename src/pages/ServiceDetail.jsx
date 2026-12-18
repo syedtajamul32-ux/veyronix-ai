@@ -7,14 +7,11 @@ import CTA from '../components/CTA'
 import { Reveal } from '../components/Scroll3D'
 import { getService, services } from '../data/services'
 import { plans } from '../data/pricing'
-import CurrencySwitch from '../components/CurrencySwitch'
-import { useCurrency } from '../lib/currency'
 import { whatsappLink } from '../data/config'
 import NotFound from './NotFound'
 
 export default function ServiceDetail() {
   const { slug } = useParams()
-  const [currency] = useCurrency()
   const s = getService(slug)
   if (!s) return <NotFound />
   const own = plans.filter((p) => p.visible && p.categoryId === slug)
@@ -39,10 +36,8 @@ export default function ServiceDetail() {
             <h3 className="mt-7">Suited to</h3><p className="mt-2 text-mute">{s.customers.join(', ')}</p>
           </Reveal>
         </div>
-        <h2 className="mt-20 mb-6">{s.short} pricing</h2>
-        <div className="mb-8"><CurrencySwitch /></div>
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">{own.map((p) => <PricingCard key={p.id} plan={p} currency={currency} />)}</div>
-        <p className="mt-8 text-mute">Monthly maintenance and support are priced separately. <Link to="/pricing#maintenance" className="link">See maintenance plans</Link>.</p>
+        <h2 className="mt-20 mb-8">{s.short} pricing</h2>
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">{own.map((p) => <PricingCard key={p.id} plan={p} currency="INR" />)}</div>
         <h2 className="mt-20 mb-5 !text-3xl">Other services</h2>
         <ul className="flex flex-wrap gap-2">{services.filter((x) => x !== s).map((x) => <li key={x.slug}><Link to={`/services/${x.slug}`} className="block border border-line px-3 py-2 hover:border-violet">{x.title}</Link></li>)}</ul>
       </div>

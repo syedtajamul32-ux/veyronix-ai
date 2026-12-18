@@ -7,7 +7,7 @@ const page = (title, description) => ({ title, description })
 const staticPages = {
   '/': page('Veyronix AI | Websites, AI solutions and business software', 'Websites, AI chatbots, automation and custom software built around your business. Worldwide project delivery by Veyronix AI.'),
   '/services': page('Services | Veyronix AI', 'Nine services: websites, chatbots, automation, AI agents, apps, SaaS, CRM, HRM and social media management.'),
-  '/pricing': page('Pricing | Veyronix AI', 'Starting prices in INR and USD for websites, apps, chatbots, AI agents, automation, CRM, HRM, SaaS, social media and monthly maintenance.'),
+  '/pricing': page('Pricing | Veyronix AI', 'Website plans in INR and USD, custom quotes for software and AI projects, and clear notes on recurring costs.'),
   '/about': page('About | Veyronix AI', 'Veyronix AI is a technology agency founded by Tajamul Reyaz, building practical digital solutions for businesses.'),
   '/how-we-work': page('How We Work | Veyronix AI', 'Discovery, planning, design, development, testing and delivery: the six stages of a Veyronix AI project.'),
   '/demos': page('Demo projects | Veyronix AI', 'Try demonstration projects: a booking website, a help assistant and a sales pipeline.'),

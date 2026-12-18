@@ -9,10 +9,26 @@ import './styles/globals.css'
 import App, { preloadFor } from './App'
 
 const root = document.getElementById('root')
-const app = <StrictMode><BrowserRouter><App /></BrowserRouter></StrictMode>
+
+const app = (
+  <StrictMode>
+    <BrowserRouter basename="/veyronix-ai">
+      <App />
+    </BrowserRouter>
+  </StrictMode>
+)
+
 // Prerendered pages are hydrated; dev server and unknown URLs render from scratch.
-const path = location.pathname.replace(/\/+$/, '') || '/'
+const path = location.pathname
+  .replace(/^\/veyronix-ai/, '')
+  .replace(/\/+$/, '') || '/'
+
 preloadFor(path).catch(() => {}).then(() => {
-  if (root.dataset.path === path) startTransition(() => { hydrateRoot(root, app) })
-  else createRoot(root).render(app)
+  if (root.dataset.path === path) {
+    startTransition(() => {
+      hydrateRoot(root, app)
+    })
+  } else {
+    createRoot(root).render(app)
+  }
 })

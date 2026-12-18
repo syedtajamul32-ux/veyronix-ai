@@ -7,7 +7,6 @@ import CookieConsent from './CookieConsent'
 import WhatsAppButton from './WhatsAppButton'
 import SeoMeta from './SeoMeta'
 import { ScrollProgress } from './Scroll3D'
-import { detectCurrency } from '../lib/currency'
 
 function ScrollManager() {
   const { pathname, hash } = useLocation()
@@ -27,7 +26,6 @@ function ScrollManager() {
 }
 
 export default function Layout() {
-  useEffect(() => { detectCurrency() }, [])
   return (
     <LazyMotion features={domAnimation} strict>
       <a href="#main" className="btn btn-primary fixed top-2 left-2 z-[80] -translate-y-24 focus:translate-y-0">Skip to content</a>
