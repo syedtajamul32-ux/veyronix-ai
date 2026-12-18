@@ -1,0 +1,15 @@
+export const faqs = [
+  ['Services', 'What services does Veyronix AI offer?', 'Websites, AI chatbots, AI automation, AI agents, mobile and web applications, SaaS, CRM and HRM software, and social media management.'],
+  ['Pricing', 'How is project pricing decided?', 'Website plans have listed price ranges. Other work is quoted after we understand the scope, because features and integrations change the effort.'],
+  ['Payments', 'How do payments work?', 'Payments are generally split into 50% advance and 50% on delivery, as agreed before the project begins. The payment method is confirmed in your proposal.'],
+  ['International', 'Do you work with international clients?', 'Yes. We work with clients worldwide, communicate online and can quote in INR or USD.'],
+  ['Timelines', 'How long does a project take?', 'Website plans usually take 1 to 10 days depending on the plan. Applications and software take longer, and the timeline is written into the proposal. Delays in receiving content or approvals move the date.'],
+  ['Hosting', 'Is website hosting included?', 'It depends on the plan and the kind of site. Your proposal states where it will be hosted, who owns the account and any recurring cost.'],
+  ['Domains', 'Is a domain included?', 'Domain inclusion depends on the selected website plan. Confirm the registration period and renewal cost before you start.'],
+  ['Maintenance', 'Do you maintain websites after delivery?', 'We provide the support agreed for your project. Ongoing maintenance can be arranged separately.'],
+  ['Revisions', 'How many revisions do I get?', 'The number of revision rounds is stated in your proposal. Requests outside the agreed scope are quoted before we start them.'],
+  ['AI tools', 'Which AI tools do you use?', 'We choose tools to suit the task, budget and privacy needs, and tell you which third-party services will process your data.'],
+  ['AI tools', 'Can AI make mistakes?', 'Yes. AI systems can give wrong or incomplete answers. We test them, set limits and include a route to a person for important matters.'],
+  ['Custom work', 'Can you build something not listed here?', 'Often, yes. Describe the problem on the contact page and we will tell you honestly whether we are a good fit.'],
+  ['Refunds', 'What is the refund policy?', 'Refunds depend on the work already completed and the terms agreed before the project. See the Refund Policy page.'],
+].map(([category, question, answer]) => ({ category, question, answer }))
