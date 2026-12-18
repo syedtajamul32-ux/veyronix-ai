@@ -8,7 +8,7 @@ import { config, instagramLink, mailLink, whatsappLink } from '../data/config'
 import { getService, services } from '../data/services'
 import { isEmail, postForm } from '../lib/forms'
 
-const budgets = ['Not sure yet', 'Under ₹15,000 / $330', '₹15,000–30,000 / $330–670', '₹30,000–1,00,000 / $670–2,220', 'Above ₹1,00,000 / $2,220']
+const budgets = ['Not sure yet', 'Under ₹10,000 / $200', '₹10,000–25,000 / $200–500', '₹25,000–75,000 / $500–1,500', '₹75,000–1,50,000 / $1,500–3,000', 'Above ₹1,50,000 / $3,000']
 const empty = { name: '', email: '', business: '', service: '', budget: budgets[0], description: '', website: '' }
 
 function validate(v) {

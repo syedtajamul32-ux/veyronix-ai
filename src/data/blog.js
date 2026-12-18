@@ -1,7 +1,7 @@
 // Body format: array of [heading, paragraph, paragraph...]. Rendered as plain text (no HTML).
 export const posts = [
   {
-    slug: 'what-a-small-business-website-needs', title: 'What a small business website actually needs', category: 'Websites', date: '2026-12-01', image: '/images/blog-websites.svg',
+    slug: 'what-a-small-business-website-needs', title: 'What a small business website actually needs', category: 'Websites', date: '2026-12-01', image: '/images/blog-websites.jpg',
     excerpt: 'What a visitor looks for before they call you, and what you can safely skip.',
     body: [
       ['Answer the visitor first', 'People arrive with questions: do you do the thing I need, where are you, what does it cost, and how do I reach you. Put those answers near the top in plain words.', 'A price range is better than silence. It saves both of you a conversation that was never going to work.'],
@@ -11,7 +11,7 @@ export const posts = [
     ],
   },
   {
-    slug: 'when-a-chatbot-helps', title: 'When a chatbot helps, and when it gets in the way', category: 'AI', date: '2026-12-08', image: '/images/blog-ai.svg',
+    slug: 'when-a-chatbot-helps', title: 'When a chatbot helps, and when it gets in the way', category: 'AI', date: '2026-12-08', image: '/images/blog-ai.jpg',
     excerpt: 'Chatbots are useful for repeated questions. They are a poor substitute for a person when the stakes are high.',
     body: [
       ['Good fits', 'Opening hours, prices, delivery areas, appointment requests and order status are repeated and predictable. A bot can handle them at any hour.'],
@@ -20,7 +20,7 @@ export const posts = [
     ],
   },
   {
-    slug: 'automate-follow-ups', title: 'Start automating with your follow-ups', category: 'Automation', date: '2026-12-14', image: '/images/blog-automation.svg',
+    slug: 'automate-follow-ups', title: 'Start automating with your follow-ups', category: 'Automation', date: '2026-12-14', image: '/images/blog-automation.jpg',
     excerpt: 'The least glamorous automation is often the one that pays for itself first.',
     body: [
       ['Why follow-ups', 'Enquiries go cold because someone was busy. A reminder or first reply sent on time needs little judgement, which makes it a good first workflow.'],
